@@ -54,7 +54,7 @@ This project builds a leakage-free, interpretable machine learning pipeline on t
 
 ## Key Inferences (SHAP Explainability)
 
-![SHAP Feature Impact](images/06_shap_summary.png)
+![SHAP Feature Impact](images_predicitive_maintenance/06_shap_summary.png)
 
 * **Engineered Features Validated:** Both physics-based features—`Power_W` (#3) and `Temp_diff_K` (#5)—ranked in the top 5 predictors alongside `Tool_wear_min`, `Rotational_speed_rpm`, and `Torque_Nm`.
 * **Physical Failure Drivers:** High tool wear, high torque, low rotational speed, and narrow temperature differentials sharply increase failure risk—aligning with real-world wear, overstrain, and overheating mechanics.
